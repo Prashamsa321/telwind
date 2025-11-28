@@ -1,0 +1,29 @@
+
+body
+{
+    margin: 0px;
+    padding: 20px;
+}
+.hero{
+    text-align: center;
+    border: 200px;
+}
+.Login
+{
+    background-color: aqua;
+    padding: 70px;
+    height: 200px;
+    width: 300px;
+    /* display: flex; */
+}
+.register{
+    background-color: rgb(21, 135, 229);
+    padding: 70px;
+    height: 200px;
+    width: 300px;
+    display: flex;
+}
+.form{
+    display: flex;
+    justify-content: center;
+}

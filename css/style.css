@@ -1,0 +1,21 @@
+.body{
+    margin: 0;
+    padding: 0;
+}
+.student1{
+    color: aqua;
+    background-color: black;
+}
+.Student{
+    background-color: yellowgreen;
+}
+.greet{
+    background-color: brown;
+}
+#hello{
+    color: blue;
+}
+h2
+{
+    color:rgb(190, 27, 219);
+}

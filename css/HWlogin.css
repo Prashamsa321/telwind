@@ -1,0 +1,58 @@
+ body{
+    text-align: center;
+    background-color:beige;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 50px;
+} 
+.form{
+    /* text-align: center; */
+    background-color: white;
+    padding: 0px;
+    margin: 0px;
+    width: 300px;
+    justify-content: center;
+    border-radius: 10px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    align-items: center;
+    height: 350px;
+    
+}
+.heading{
+    background: linear-gradient(to right, rgb(106, 0, 255),rgb(237, 0, 146));
+    width: 300px;
+    text-align:center;
+    /* height: 50px; */
+    /* display: flex; */
+    align-content: center;
+    justify-content: center;
+    border-top-left-radius:20px ;
+    border-top-right-radius: 20px;
+    /* border-radius: 10px; */
+  
+}
+button
+{
+    background: linear-gradient(purple,pink);
+    width: 200px;
+    /* justify-content: center; */
+    margin: 15px;
+    padding: 2px;
+    height: 40px;
+    border-radius: 20px;
+    
+}
+.formbody
+{
+    padding: 20px;
+}
+input
+{
+    border-radius: 15px;
+    text-align: left;
+    border-style: solid;
+    padding: 10px;
+
+}

@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap');
+/* .nav
+{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    justify-content: space-between;
+} */
+body
+{
+    margin: 0px;
+    padding: 0px;
+    font-family: Roboto;
+    
+}
+nav
+{
+    background-color: #002147;
+    color: white; 
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    height: 100px;
+    padding: 0px 100px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    
+    
+}
+nav li a{
+    color: white;  
+    margin-right: 10px;
+    /* justify-content: space-between; */   
+}
+nav li
+{
+    /* margin-right: 100px; */
+    margin-top: 30px;
+}
+
+.logo i
+{
+   height: 40px;
+   width: 40px;
+   font-size: 30px;
+   border-radius: 200px;
+   background-color: yellow;
+   margin-top: 30px;
+   color: black;
+   margin-right: 10px;
+} 
+nav li a
+{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+   
+    
+}
+.home-hero{
+    background-image: url(./../img.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: Roboto;
+    
+
+}
+.home-hero p{
+    width: 600px;
+}
+.home-hero button
+{
+    background-color: navy;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: 1px solid navy;
+    /* font-size: larger; */
+}
+.home-hero button:hover
+{
+    background-color: #041830;
+}
+.nav button
+{
+    background-color: yellow;
+    height: 40px;
+    border-radius: 2px;
+    border: 1px solid yellow;
+    
+
+}
+.nav button:hover
+{
+    background-color: #03172f;
+    color: white;
+    border-color: rgb(253, 200, 0);
+}
+.text
+{
+    text-align: center !important;
+    width: 700px;
+    margin-left: 250px;
+    
+}
+.facility
+{
+    width: 400px;
+    height: 200px;
+    margin-left: 20px;
+    margin: 20px;
+    border: 20px;
+    text-align: center;
+
+}
+.facility i{
+    font-size: 40px;
+    border-radius: 100%;
+    padding: 20px;
+    background-color: rgba(242, 240, 240, 0.929);
+}
+.lecturer
+{
+    width: 400px;
+    height: 200px;
+    margin-left: 20px;
+    margin: 20px;
+    border: 20px;
+    text-align: center;
+   ;
+}
+.lecturer i{
+    font-size: 40px;
+    background-color: rgba(242, 240, 240, 0.929);
+    border-radius: 100%;
+    padding: 20px;
+    height: 50px;
+    width: 50px;
+}
+.book
+{   
+    width: 400px;
+    height: 200px;
+    margin-left: 20px;
+    margin: 20px;
+    border: 20px;
+    text-align: center;
+   
+}
+.book i{
+    font-size: 40px;
+    border-radius: 100%;
+    padding: 20px;
+    background-color: rgba(242, 240, 240, 0.929);
+}
+#section
+{
+    display: flex;
+    margin-left: 20px;
+    margin: 20px;
+    border: 20px;
+}

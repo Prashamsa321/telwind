@@ -1,0 +1,31 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Stack+Sans+Notch:wght@200..700&display=swap');
+
+body
+{
+    background: linear-gradient(to right, rgb(106, 0, 255),rgb(237, 0, 146));
+    /* width: 300px; */
+    /* text-align: center; */
+    justify-content: center;
+    display: flex;
+    width: 1000px;
+    padding: 50px;
+    font-family: "Noto Sans JP", sans-serif;
+    
+}
+.head
+{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 2px;
+    border-top-right-radius: 20px ;
+    border-top-left-radius: 20px;
+    
+}
+.formbody
+{
+    background-color:whitesmoke;
+    padding: 20px;
+
+}
