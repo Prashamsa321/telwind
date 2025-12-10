@@ -1,0 +1,28 @@
+body
+{
+    background-color: aqua;
+    margin: 0px;
+    padding: 0px;
+    
+}
+.box{
+    display: flex;
+    height: 50vh;
+    width: 100vw;
+
+
+}
+.items
+{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    margin: 3px;
+}
+@media screen and ( max-width: 960px ) 
+{
+    .box
+    {
+        flex-wrap: wrap;
+    }
+}
