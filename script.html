@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <div>
+
+        <h1 id="name"> Your name is <span id="name"></span></h1>
+        <p id="age"> </p>
+    </div>
+    <script>
+        const name1 = prompt("Your name");
+        const age1 = prompt("Your age");
+        console.table([name1, age1])
+        // console.table(name, age)
+
+        document.getElementById("name").innerHTML = name1;
+        document.getElementById("age").innerHTML = age1
+
+    </script> -->
+
+    <!-- <div>
+    <h1>
+        <input type="text" id="firstName">
+        <h1 id="showinh1"></h1>
+        <button onclick="showName()"> Show Name</button>
+    </h1>
+    <script>
+        function showName()
+        {
+            const name = document.getElementById("firstName").value
+            console.log(name);
+            
+            document.getElementById("showinh1").innerHTML="Your first name is "+ name
+        }
+    </script> -->
+   
+    <div class="items-center justify-center bg-blue-300 w-75 ml-125 mt-20 p-2">
+        <h2 class="font-bold text-center text-2xl"><u>Sign Up </u></h2>
+        First Name: <input type="text" id="FirstName" placeholder="Enter Your First Name" class="border-1  m-2   border-black ">
+        Last Name: <input type="text" id="LastName" placeholder="Enter Your Last Name" class="border-1 m-2   border-black ">
+        Age:<input type="number" id="age" placeholder="Enter your Age" class="border-1 ml-15 m-2   border-black">
+        Address:<input type="text" id="address" placeholder="Enter your Address" class="border-1 ml-8 m-2   border-black">
+        Email:<input type="email" id="email" placeholder="Enter your email" class="border-1 m-2 ml-13  border-black">
+        Phone:<input type="number" id="phone" placeholder="Enter your number" class="border-1 ml-11 m-2  border-black">
+        
+        <p id="Showdatainh1"></p>
+        <p id="Showdatainh2"></p>
+        <p id="Showdatainh3"></p>
+        <p id="Showdatainh4"></p>
+        <p id="Showdatainh5"></p>
+        <p id="Showdatainh6"></p>
+        <button onclick="Showdata()" class="bg-blue-900 text-blue-50  p-1 mt-4 hover:cursor-pointer"> show details</button>
+
+    </div>
+
+    <script>
+        function Showdata() {
+            const FirstName = document.getElementById("FirstName").value
+            document.getElementById("Showdatainh1").innerHTML = "Your First Name is " + FirstName
+
+            const LastName = document.getElementById("LastName").value
+            document.getElementById("Showdatainh2").innerHTML = "Your Last Name is " + LastName
+
+            const age = document.getElementById("age").value
+            document.getElementById("Showdatainh3").innerHTML = "Your Age is " + age
+
+            const Address = document.getElementById("address").value
+            document.getElementById("Showdatainh4").innerHTML = "Your Address is " + Address
+
+            const email = document.getElementById("email").value
+            document.getElementById("Showdatainh5").innerHTML = "Your Email is " + email
+
+            const phone = document.getElementById("phone").value
+            document.getElementById("Showdatainh6").innerHTML = "Your phone number is " + phone
+
+
+
+        }
+    </script>
+
+</body>
+
+</html>
